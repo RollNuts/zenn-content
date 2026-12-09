@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="700" viewBox="0 0 500 700">
+<rect width="500" height="700" fill="#101a2b"/>
+<path d="M350 0L500 0L500 230Z" fill="#182b3b"/>
+<rect x="36" y="38" width="101" height="5" fill="#55dbb3"/>
+<text x="36" y="76" fill="#a9bdce" font-family="Arial,sans-serif" font-size="17" letter-spacing="3">ROLLNUTS</text>
+<g fill="#f3f7fb" font-family="Arial,sans-serif" font-weight="700" font-size="57" letter-spacing="-1">
+<text x="33" y="169">REVIEW</text><text x="33" y="230">EVIDENCE</text><text x="33" y="291">LAB</text></g>
+<text x="37" y="329" fill="#a9bdce" font-family="Arial,sans-serif" font-size="17">A hands-on change review workbook</text>
+<g fill="none" stroke="#55dbb3" stroke-width="2"><path d="M64 386H233L356 439H431"/><path d="M233 386L356 386"/></g>
+<g fill="#101a2b" stroke="#55dbb3" stroke-width="2"><circle cx="64" cy="386" r="8"/><circle cx="233" cy="386" r="8"/><circle cx="356" cy="386" r="8"/><circle cx="431" cy="439" r="8"/></g>
+<g font-family="Arial,sans-serif" font-size="18"><text x="37" y="505" fill="#55dbb3">01</text><text x="81" y="505" fill="#f3f7fb">Passing repairs and requirements</text>
+<text x="37" y="550" fill="#55dbb3">02</text><text x="81" y="550" fill="#f3f7fb">Worktree and committed history</text>
+<text x="37" y="595" fill="#55dbb3">03</text><text x="81" y="595" fill="#f3f7fb">Co-change counts and thresholds</text></g>
+<path d="M36 632H464" stroke="#33475d"/>
+<text x="36" y="666" fill="#a9bdce" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">GIT  /  PYTHON  /  LOCAL PRACTICE</text>
+</svg>
